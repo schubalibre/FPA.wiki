@@ -1,0 +1,1 @@
+Nachdem Ihr Git installiert habt werden hier noch ein paar Konfugurationen vorgestellt.
