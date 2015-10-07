@@ -4,8 +4,11 @@ Erzeugt ein Unterverzeichnis .git, in dem alle relevanten Git Repository Daten e
     $ git status 	
 Es zeigt euch die aktuelle Branch an, auf der ihr seid undden Zustand des Repository.
 
-    $ git add main.java / . 	
+    $ git add main.java 	
 Um eine neue Datei zur Versionskontrolle hinzuzufügen, verwendest Du den Befehl git add.
+
+    $ git add .	
+Leerzeichen . addet alle Dateien ins Stage.
 
     $ git commit -m "Story 182: Fix benchmarks for speed" 	
 Legt ein Commit an, mit den Dateien zu dem Zeitpunkt an dem du sie geadded hast!!!!! -m “text” ist eine schnell Version für die Commit Nachricht.
